@@ -1,6 +1,6 @@
 platform :ios, '17.2'
 
-target 'DynamoxQuiz' do
+target 'TriviaQuiz' do
   use_frameworks!
 
   pod 'RxSwift', '~> 6.5'

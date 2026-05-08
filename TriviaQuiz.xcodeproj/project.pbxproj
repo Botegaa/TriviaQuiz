@@ -31,7 +31,7 @@
 		365CA76A2E3D6723002F4F30 /* QuizViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 365CA7692E3D6723002F4F30 /* QuizViewModel.swift */; };
 		36EDB1262FADA65B00298AD9 /* TriviaResponse.swift in Sources */ = {isa = PBXBuildFile; fileRef = 36EDB1252FADA65B00298AD9 /* TriviaResponse.swift */; };
 		36EDB12A2FADAAA700298AD9 /* String+HTMLDecoded.swift in Sources */ = {isa = PBXBuildFile; fileRef = 36EDB1292FADAAA700298AD9 /* String+HTMLDecoded.swift */; };
-		EE6F0B54D873D8F0A08AA24D /* Pods_DynamoxQuiz.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 6E8E84027464C2E7DACC527A /* Pods_DynamoxQuiz.framework */; };
+		D81F7A3354A6218472B916D7 /* Pods_TriviaQuiz.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = FBC3AC3431874B4885ED3DFA /* Pods_TriviaQuiz.framework */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -53,6 +53,7 @@
 
 /* Begin PBXFileReference section */
 		1D51BE3829ED0BFC8BBA34EB /* Pods-DynamoxQuiz.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-DynamoxQuiz.release.xcconfig"; path = "Target Support Files/Pods-DynamoxQuiz/Pods-DynamoxQuiz.release.xcconfig"; sourceTree = "<group>"; };
+		2E335D4DA1B9ADA09F49DA46 /* Pods-TriviaQuiz.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-TriviaQuiz.debug.xcconfig"; path = "Target Support Files/Pods-TriviaQuiz/Pods-TriviaQuiz.debug.xcconfig"; sourceTree = "<group>"; };
 		3630F6262E32ACC0006D9E21 /* TriviaQuiz.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TriviaQuiz.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		3630F6292E32ACC0006D9E21 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
 		3630F62B2E32ACC0006D9E21 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
@@ -84,8 +85,9 @@
 		365CA7692E3D6723002F4F30 /* QuizViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuizViewModel.swift; sourceTree = "<group>"; };
 		36EDB1252FADA65B00298AD9 /* TriviaResponse.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TriviaResponse.swift; sourceTree = "<group>"; };
 		36EDB1292FADAAA700298AD9 /* String+HTMLDecoded.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "String+HTMLDecoded.swift"; sourceTree = "<group>"; };
-		6E8E84027464C2E7DACC527A /* Pods_DynamoxQuiz.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_DynamoxQuiz.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		9D35989AF250CFBC73697E8B /* Pods-TriviaQuiz.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-TriviaQuiz.release.xcconfig"; path = "Target Support Files/Pods-TriviaQuiz/Pods-TriviaQuiz.release.xcconfig"; sourceTree = "<group>"; };
 		CFEC786D4D3102E63FA293AB /* Pods-DynamoxQuiz.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-DynamoxQuiz.debug.xcconfig"; path = "Target Support Files/Pods-DynamoxQuiz/Pods-DynamoxQuiz.debug.xcconfig"; sourceTree = "<group>"; };
+		FBC3AC3431874B4885ED3DFA /* Pods_TriviaQuiz.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_TriviaQuiz.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -93,7 +95,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				EE6F0B54D873D8F0A08AA24D /* Pods_DynamoxQuiz.framework in Frameworks */,
+				D81F7A3354A6218472B916D7 /* Pods_TriviaQuiz.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -117,7 +119,7 @@
 		3630F61D2E32ACC0006D9E21 = {
 			isa = PBXGroup;
 			children = (
-				3630F6282E32ACC0006D9E21 /* DynamoxQuiz */,
+				3630F6282E32ACC0006D9E21 /* TriviaQuiz */,
 				3630F6272E32ACC0006D9E21 /* Products */,
 				373FF59ABF195C78C9E19006 /* Pods */,
 				3630F6682E384C58006D9E21 /* .gitignore */,
@@ -135,7 +137,7 @@
 			name = Products;
 			sourceTree = "<group>";
 		};
-		3630F6282E32ACC0006D9E21 /* DynamoxQuiz */ = {
+		3630F6282E32ACC0006D9E21 /* TriviaQuiz */ = {
 			isa = PBXGroup;
 			children = (
 				3630F6812E3B34A0006D9E21 /* Extensions */,
@@ -149,7 +151,7 @@
 				3630F6342E32ACC3006D9E21 /* LaunchScreen.storyboard */,
 				3630F6372E32ACC3006D9E21 /* Info.plist */,
 			);
-			path = DynamoxQuiz;
+			path = TriviaQuiz;
 			sourceTree = "<group>";
 		};
 		3630F6602E32B563006D9E21 /* Views */ = {
@@ -243,6 +245,8 @@
 			children = (
 				CFEC786D4D3102E63FA293AB /* Pods-DynamoxQuiz.debug.xcconfig */,
 				1D51BE3829ED0BFC8BBA34EB /* Pods-DynamoxQuiz.release.xcconfig */,
+				2E335D4DA1B9ADA09F49DA46 /* Pods-TriviaQuiz.debug.xcconfig */,
+				9D35989AF250CFBC73697E8B /* Pods-TriviaQuiz.release.xcconfig */,
 			);
 			path = Pods;
 			sourceTree = "<group>";
@@ -253,7 +257,7 @@
 				365CA7562E3B4CEE002F4F30 /* RealmSwift.framework */,
 				365CA7532E3B4CE8002F4F30 /* realm-monorepo.xcframework */,
 				365CA7502E3B4CDF002F4F30 /* Realm.framework */,
-				6E8E84027464C2E7DACC527A /* Pods_DynamoxQuiz.framework */,
+				FBC3AC3431874B4885ED3DFA /* Pods_TriviaQuiz.framework */,
 			);
 			name = Frameworks;
 			sourceTree = "<group>";
@@ -339,7 +343,7 @@
 					};
 				};
 			};
-			buildConfigurationList = 3630F6212E32ACC0006D9E21 /* Build configuration list for PBXProject "DynamoxQuiz" */;
+			buildConfigurationList = 3630F6212E32ACC0006D9E21 /* Build configuration list for PBXProject "TriviaQuiz" */;
 			compatibilityVersion = "Xcode 14.0";
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
@@ -397,15 +401,15 @@
 			files = (
 			);
 			inputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-DynamoxQuiz/Pods-DynamoxQuiz-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+				"${PODS_ROOT}/Target Support Files/Pods-TriviaQuiz/Pods-TriviaQuiz-frameworks-${CONFIGURATION}-input-files.xcfilelist",
 			);
 			name = "[CP] Embed Pods Frameworks";
 			outputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-DynamoxQuiz/Pods-DynamoxQuiz-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+				"${PODS_ROOT}/Target Support Files/Pods-TriviaQuiz/Pods-TriviaQuiz-frameworks-${CONFIGURATION}-output-files.xcfilelist",
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
-			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-DynamoxQuiz/Pods-DynamoxQuiz-frameworks.sh\"\n";
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-TriviaQuiz/Pods-TriviaQuiz-frameworks.sh\"\n";
 			showEnvVarsInLog = 0;
 		};
 		5FE89F5CCA1963262EA845DC /* [CP] Check Pods Manifest.lock */ = {
@@ -423,7 +427,7 @@
 			outputFileListPaths = (
 			);
 			outputPaths = (
-				"$(DERIVED_FILE_DIR)/Pods-DynamoxQuiz-checkManifestLockResult.txt",
+				"$(DERIVED_FILE_DIR)/Pods-TriviaQuiz-checkManifestLockResult.txt",
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
@@ -619,7 +623,7 @@
 		};
 		3630F6512E32ACC4006D9E21 /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = CFEC786D4D3102E63FA293AB /* Pods-DynamoxQuiz.debug.xcconfig */;
+			baseConfigurationReference = 2E335D4DA1B9ADA09F49DA46 /* Pods-TriviaQuiz.debug.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -628,7 +632,7 @@
 				DEVELOPMENT_TEAM = 9VXHB7ZS42;
 				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = DynamoxQuiz/Info.plist;
+				INFOPLIST_FILE = TriviaQuiz/Info.plist;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
@@ -647,7 +651,7 @@
 		};
 		3630F6522E32ACC4006D9E21 /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 1D51BE3829ED0BFC8BBA34EB /* Pods-DynamoxQuiz.release.xcconfig */;
+			baseConfigurationReference = 9D35989AF250CFBC73697E8B /* Pods-TriviaQuiz.release.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -656,7 +660,7 @@
 				DEVELOPMENT_TEAM = 9VXHB7ZS42;
 				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = DynamoxQuiz/Info.plist;
+				INFOPLIST_FILE = TriviaQuiz/Info.plist;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
@@ -752,7 +756,7 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		3630F6212E32ACC0006D9E21 /* Build configuration list for PBXProject "DynamoxQuiz" */ = {
+		3630F6212E32ACC0006D9E21 /* Build configuration list for PBXProject "TriviaQuiz" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				3630F64E2E32ACC4006D9E21 /* Debug */,
