@@ -22,7 +22,6 @@ class HomeVC: UIViewController {
         navigationItem.hidesBackButton = true
         self.navigationController?.interactivePopGestureRecognizer?.isEnabled = false
         self.navigationController?.interactivePopGestureRecognizer?.delegate = nil
-        let userName = homeScreen.nameTextField.text ?? ""
         setupDismissKeyboardGesture()
     }
     

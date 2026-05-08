@@ -7,8 +7,12 @@
 
 import Foundation
 
-struct Question: Decodable {
-    let id: String
-    let statement: String
-    let options: [String]
+struct Question {
+    let question: String
+    let correctAnswer: String
+    let incorrectAnswers: [String]
+
+    var allAnswers: [String] {
+        (incorrectAnswers + [correctAnswer]).shuffled()
+    }
 }

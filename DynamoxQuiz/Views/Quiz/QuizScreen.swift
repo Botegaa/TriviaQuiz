@@ -9,7 +9,6 @@ import UIKit
 class QuizScreen: UIView {
     
     let viewModel = QuizViewModel()
-    lazy var logoImage = UIImageView.appLogo()
     
     lazy var questionView : UIView = {
         let view = UIView()
@@ -41,7 +40,7 @@ class QuizScreen: UIView {
     }()
     
     func updateQuestion(with question: Question) {
-       questionLabel.text = question.statement
+        questionLabel.text = question.question
    }
     
     
@@ -65,12 +64,26 @@ class QuizScreen: UIView {
         fatalError("init(coder:) has not been implemented")
     }
     
+    lazy var loadingOverlay: UIView = {
+        let view = UIView()
+        view.backgroundColor = UIColor.black.withAlphaComponent(0.4)
+        view.isHidden = true
+        return view
+    }()
+
+    lazy var loadingIndicator: UIActivityIndicatorView = {
+        let indicator = UIActivityIndicatorView(style: .large)
+        indicator.color = .gray
+        return indicator
+    }()
+    
     private func addElements(){
-        addSubview(logoImage)
         addSubview(questionView)
         questionView.addSubview(questionCounterLabel)
         questionView.addSubview(questionLabel)
         addSubview(answersStackView)
+        addSubview(loadingOverlay)
+        loadingOverlay.addSubview(loadingIndicator)
 
         for option in ["A", "B", "C", "D", "E"] {
             let answer = AnswerButtonView()
@@ -84,30 +97,41 @@ class QuizScreen: UIView {
     }
     
 
-    func updateOptions(
-        with options: [String],
-        questionId: String,
-        submitAction: @escaping (String) -> Void
-    ) {
-        answersStackView.arrangedSubviews.forEach { $0.removeFromSuperview() }
+   func updateOptions(
+    with options: [String],
+    submitAction: @escaping (String) -> Void
+) {
+    answersStackView.arrangedSubviews.forEach { $0.removeFromSuperview() }
 
-        for option in options {
-            let buttonView = AnswerButtonView()
-            buttonView.button.setTitle(option, for: .normal)
-            buttonView.button.titleLabel?.textAlignment = .center
-            buttonView.button.titleLabel?.font = UIFont(name: "Poppins-Regular", size: 12)
-            buttonView.button.titleLabel?.numberOfLines = 4
+    for option in options {
+        let buttonView = AnswerButtonView()
+        buttonView.button.setTitle(option, for: .normal)
+        buttonView.button.titleLabel?.textAlignment = .center
+        buttonView.button.titleLabel?.font = UIFont(name: "Poppins-Regular", size: 12)
+        buttonView.button.titleLabel?.numberOfLines = 4
 
-            buttonView.onTap = {
-                submitAction(option)
-            }
-
-            buttonView.snp.makeConstraints { make in
-                make.height.equalTo(65)
-            }
-
-            answersStackView.addArrangedSubview(buttonView)
+        buttonView.onTap = {
+            submitAction(option)
         }
+
+        buttonView.snp.makeConstraints { make in
+            make.height.equalTo(65)
+        }
+
+        answersStackView.addArrangedSubview(buttonView)
+    }
+}
+    
+    func showLoading() {
+        loadingOverlay.isHidden = false
+        loadingIndicator.startAnimating()
+        isUserInteractionEnabled = false
+    }
+
+    func hideLoading() {
+        loadingOverlay.isHidden = true
+        loadingIndicator.stopAnimating()
+        isUserInteractionEnabled = true
     }
     
     func highlightButtons(selectedAnswer: String, isCorrect: Bool) {
@@ -125,25 +149,28 @@ class QuizScreen: UIView {
 
     
     private func setupContraints(){
-        logoImgSetupConstraints()
         questionViewSetupConstraints()
         questionCounterLabelSetupConstraints()
         questionLabelSetupConstraints()
         answerStackSetupConstraints()
+        loadingconstraints()
     }
     
-    private func logoImgSetupConstraints(){
-           logoImage.snp.makeConstraints { make in
-               make.top.equalToSuperview().offset(55)
-               make.centerX.equalTo(snp.centerX)
-               make.width.equalTo(56)
-               make.height.equalTo(56)
-           }
-       }
+   
+    
+     private func loadingconstraints(){
+         loadingOverlay.snp.makeConstraints { make in
+             make.edges.equalToSuperview()
+         }
+
+         loadingIndicator.snp.makeConstraints { make in
+             make.center.equalToSuperview()
+         }       }
+    
     
     private func questionViewSetupConstraints(){
         questionView.snp.makeConstraints { make in
-            make.top.equalTo(logoImage.snp.bottom).offset(32)
+            make.top.equalToSuperview().offset(55)
             make.left.equalTo(24)
             make.right.equalToSuperview().inset(24)
             make.height.equalTo(150)

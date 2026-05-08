@@ -13,7 +13,7 @@ class ResultScreen: UIView {
     lazy var correctLabel = UILabel()
     lazy var wrongLabel = UILabel()
     
-    lazy var logoImage = UIImageView.appLogo()
+    
     
     lazy var trophyImage : UIImageView = {
         let img = UIImageView()
@@ -147,7 +147,6 @@ class ResultScreen: UIView {
     }
     
     private func addElements(){
-        addSubview(logoImage)
         addSubview(resultView)
         addSubview(trophyImage)
         resultView.addSubview(congratsLabel)
@@ -161,7 +160,6 @@ class ResultScreen: UIView {
     }
     
     private func setupContraints(){
-        logoImgSetupConstraints()
         resultViewSetupConstraints()
         restartBttnViewSetupConstraints()
         restartBttnViewSetupConstraints()
@@ -174,18 +172,11 @@ class ResultScreen: UIView {
         answerStackSetupConstraints()
     }
     
-    private func logoImgSetupConstraints(){
-           logoImage.snp.makeConstraints { make in
-               make.top.equalToSuperview().offset(55)
-               make.centerX.equalTo(snp.centerX)
-               make.width.equalTo(56)
-               make.height.equalTo(56)
-           }
-       }
+    
     
     private func resultViewSetupConstraints(){
         resultView.snp.makeConstraints { make in
-            make.top.equalTo(logoImage.snp.bottom).offset(166)
+            make.top.equalToSuperview().offset(200)
             make.left.equalToSuperview().offset(51)
             make.width.equalTo(300)
             make.height.equalTo(197)

@@ -9,11 +9,10 @@ import SnapKit
 
 class HomeScreen: UIView {
     
-    lazy var logoImage = UIImageView.appLogo()
 
     lazy var logoLabel : UILabel = {
         let label = UILabel()
-        label.text = "Dynamox Quiz"
+        label.text = "Trivia Quiz"
         label.textColor = .quizMainColor
         label.textAlignment = .center
         label.numberOfLines = 1
@@ -68,7 +67,6 @@ class HomeScreen: UIView {
     }
     
     private func addElements (){
-        addSubview(logoImage)
         addSubview(logoLabel)
         addSubview(nameTextFieldLabel)
         addSubview(nameTextField)
@@ -78,7 +76,6 @@ class HomeScreen: UIView {
     }
     
     private func setupContraints(){
-        logoImgSetupConstraints()
         logoLabelSetupConstraints()
         nameTextFieldLabelSetupConstraints()
         nameTextFieldSetupConstraints()
@@ -86,19 +83,12 @@ class HomeScreen: UIView {
         startBttnSetupConstraints()
     }
     
-    private func logoImgSetupConstraints(){
-           logoImage.snp.makeConstraints { make in
-               make.top.equalToSuperview().offset(55)
-               make.left.equalToSuperview().offset(77)
-               make.width.equalTo(56)
-               make.height.equalTo(56)
-           }
-       }
+   
     
     private func logoLabelSetupConstraints(){
            logoLabel.snp.makeConstraints { make in
-               make.top.equalTo(logoImage).offset(12)
-               make.left.equalTo(logoImage.snp.right).offset(12)
+               make.top.equalToSuperview().offset(95)
+               make.centerX.equalToSuperview()
            }
        }
     

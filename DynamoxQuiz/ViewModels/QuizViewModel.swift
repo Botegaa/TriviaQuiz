@@ -1,62 +1,65 @@
-//
-//  QuizViewModel.swift
-//  DynamoxQuiz
-//
-//  Created by Pedro Botega on 01/08/25.
-//
-
 import Foundation
 import RxSwift
 
 class QuizViewModel {
+
     private let service = APIService()
     private let disposeBag = DisposeBag()
+
     var currentQuestion: Question?
+
     let question = PublishSubject<Question>()
-    let answerResult = PublishSubject<Bool>()
     let options = PublishSubject<[String]>()
-    var questionCount = 0
-    let maxQuestions = 10
-    var correctCount = 0
-    var wrongCount = 0
+    let answerResult = PublishSubject<Bool>()
     let quizFinished = PublishSubject<Void>()
 
+    var questionCount = 0
+    let maxQuestions = 10
+
+    var correctCount = 0
+    var wrongCount = 0
+
     func loadQuestion() {
-        guard questionCount < maxQuestions else {
+
+        if questionCount >= maxQuestions {
             quizFinished.onNext(())
             return
         }
 
+        print("🔵 Carregando pergunta...")
+
         service.fetchQuestion()
+            .observe(on: MainScheduler.instance)
             .subscribe(onSuccess: { [weak self] question in
-                self?.currentQuestion = question
-                self?.question.onNext(question)
-                self?.options.onNext(question.options)
-                self?.questionCount += 1
+                guard let self = self else { return }
+
+                print("✅ Pergunta recebida:", question.question)
+
+                self.currentQuestion = question
+                self.questionCount += 1
+
+                self.question.onNext(question)
+                self.options.onNext(question.allAnswers)
+
             }, onFailure: { error in
-                print("Erro ao buscar pergunta:", error)
+                print("❌ Erro ao carregar pergunta:", error.localizedDescription)
+                DispatchQueue.main.asyncAfter(deadline: .now() + 1) {
+                    self.loadQuestion()
+                }
             })
             .disposed(by: disposeBag)
     }
+    func submitAnswer(selectedAnswer: String) {
+        guard let currentQuestion = currentQuestion else { return }
 
-    func submitAnswer(questionId: String, answer: String) {
-        service.submitAnswer(questionId: questionId, answer: answer)
-            .subscribe(onSuccess: { [weak self] response in
-                print("• ID da pergunta: \(questionId)")
-                         print("• Resposta marcada: \(answer)")
-                         print("• Resultado: \(response.result ? " CORRETA" : "ERRADA")")
-                         print("–––––––––––––––––––––––––––––––")
-                if response.result {
-                    self?.correctCount += 1
-                } else {
-                    self?.wrongCount += 1
-                }
-                self?.answerResult.onNext(response.result)
-            }, onFailure: { error in
-                print("Erro ao enviar resposta:", error)
-            })
-            .disposed(by: disposeBag)
-        
-        
+        let isCorrect = selectedAnswer == currentQuestion.correctAnswer
+
+        if isCorrect {
+            correctCount += 1
+        } else {
+            wrongCount += 1
+        }
+
+        answerResult.onNext(isCorrect)
     }
 }

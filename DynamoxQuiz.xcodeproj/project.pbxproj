@@ -24,12 +24,13 @@
 		365CA75A2E3BFA5D002F4F30 /* Poppins-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 365CA7592E3BFA5D002F4F30 /* Poppins-SemiBold.ttf */; };
 		365CA75C2E3BFA6C002F4F30 /* Poppins-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 365CA75B2E3BFA6C002F4F30 /* Poppins-Bold.ttf */; };
 		365CA75E2E3C050A002F4F30 /* AnswerOption.swift in Sources */ = {isa = PBXBuildFile; fileRef = 365CA75D2E3C050A002F4F30 /* AnswerOption.swift */; };
-		365CA7602E3C809A002F4F30 /* UIImageView+Extension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 365CA75F2E3C809A002F4F30 /* UIImageView+Extension.swift */; };
 		365CA7622E3C8AE3002F4F30 /* Poppins-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 365CA7612E3C8AE3002F4F30 /* Poppins-Medium.ttf */; };
 		365CA7642E3C8AF8002F4F30 /* Poppins-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 365CA7632E3C8AF8002F4F30 /* Poppins-Regular.ttf */; };
 		365CA7662E3C983C002F4F30 /* AnswerButtonView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 365CA7652E3C983C002F4F30 /* AnswerButtonView.swift */; };
 		365CA7682E3D45D3002F4F30 /* Assets.xcassets 15-55-38-749.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 365CA7672E3D45D3002F4F30 /* Assets.xcassets 15-55-38-749.xcassets */; };
 		365CA76A2E3D6723002F4F30 /* QuizViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 365CA7692E3D6723002F4F30 /* QuizViewModel.swift */; };
+		36EDB1262FADA65B00298AD9 /* TriviaResponse.swift in Sources */ = {isa = PBXBuildFile; fileRef = 36EDB1252FADA65B00298AD9 /* TriviaResponse.swift */; };
+		36EDB12A2FADAAA700298AD9 /* String+HTMLDecoded.swift in Sources */ = {isa = PBXBuildFile; fileRef = 36EDB1292FADAAA700298AD9 /* String+HTMLDecoded.swift */; };
 		EE6F0B54D873D8F0A08AA24D /* Pods_DynamoxQuiz.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 6E8E84027464C2E7DACC527A /* Pods_DynamoxQuiz.framework */; };
 /* End PBXBuildFile section */
 
@@ -52,13 +53,13 @@
 
 /* Begin PBXFileReference section */
 		1D51BE3829ED0BFC8BBA34EB /* Pods-DynamoxQuiz.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-DynamoxQuiz.release.xcconfig"; path = "Target Support Files/Pods-DynamoxQuiz/Pods-DynamoxQuiz.release.xcconfig"; sourceTree = "<group>"; };
-		3630F6262E32ACC0006D9E21 /* DynamoxQuiz.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = DynamoxQuiz.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		3630F6262E32ACC0006D9E21 /* TriviaQuiz.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TriviaQuiz.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		3630F6292E32ACC0006D9E21 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
 		3630F62B2E32ACC0006D9E21 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
 		3630F6352E32ACC3006D9E21 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		3630F6372E32ACC3006D9E21 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
-		3630F63C2E32ACC3006D9E21 /* DynamoxQuizTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = DynamoxQuizTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
-		3630F6462E32ACC4006D9E21 /* DynamoxQuizUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = DynamoxQuizUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		3630F63C2E32ACC3006D9E21 /* TriviaQuizTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = TriviaQuizTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		3630F6462E32ACC4006D9E21 /* TriviaQuizUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = TriviaQuizUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		3630F6592E32AE4D006D9E21 /* HomeVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeVC.swift; sourceTree = "<group>"; };
 		3630F6682E384C58006D9E21 /* .gitignore */ = {isa = PBXFileReference; lastKnownFileType = text; path = .gitignore; sourceTree = "<group>"; };
 		3630F66A2E385405006D9E21 /* HomeScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeScreen.swift; sourceTree = "<group>"; };
@@ -76,12 +77,13 @@
 		365CA7592E3BFA5D002F4F30 /* Poppins-SemiBold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Poppins-SemiBold.ttf"; sourceTree = "<group>"; };
 		365CA75B2E3BFA6C002F4F30 /* Poppins-Bold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Poppins-Bold.ttf"; sourceTree = "<group>"; };
 		365CA75D2E3C050A002F4F30 /* AnswerOption.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnswerOption.swift; sourceTree = "<group>"; };
-		365CA75F2E3C809A002F4F30 /* UIImageView+Extension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "UIImageView+Extension.swift"; sourceTree = "<group>"; };
 		365CA7612E3C8AE3002F4F30 /* Poppins-Medium.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Poppins-Medium.ttf"; sourceTree = "<group>"; };
 		365CA7632E3C8AF8002F4F30 /* Poppins-Regular.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Poppins-Regular.ttf"; sourceTree = "<group>"; };
 		365CA7652E3C983C002F4F30 /* AnswerButtonView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnswerButtonView.swift; sourceTree = "<group>"; };
 		365CA7672E3D45D3002F4F30 /* Assets.xcassets 15-55-38-749.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Assets.xcassets 15-55-38-749.xcassets"; sourceTree = "<group>"; };
 		365CA7692E3D6723002F4F30 /* QuizViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuizViewModel.swift; sourceTree = "<group>"; };
+		36EDB1252FADA65B00298AD9 /* TriviaResponse.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TriviaResponse.swift; sourceTree = "<group>"; };
+		36EDB1292FADAAA700298AD9 /* String+HTMLDecoded.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "String+HTMLDecoded.swift"; sourceTree = "<group>"; };
 		6E8E84027464C2E7DACC527A /* Pods_DynamoxQuiz.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_DynamoxQuiz.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		CFEC786D4D3102E63FA293AB /* Pods-DynamoxQuiz.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-DynamoxQuiz.debug.xcconfig"; path = "Target Support Files/Pods-DynamoxQuiz/Pods-DynamoxQuiz.debug.xcconfig"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
@@ -126,9 +128,9 @@
 		3630F6272E32ACC0006D9E21 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				3630F6262E32ACC0006D9E21 /* DynamoxQuiz.app */,
-				3630F63C2E32ACC3006D9E21 /* DynamoxQuizTests.xctest */,
-				3630F6462E32ACC4006D9E21 /* DynamoxQuizUITests.xctest */,
+				3630F6262E32ACC0006D9E21 /* TriviaQuiz.app */,
+				3630F63C2E32ACC3006D9E21 /* TriviaQuizTests.xctest */,
+				3630F6462E32ACC4006D9E21 /* TriviaQuizUITests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -222,6 +224,7 @@
 				3630F6772E3AA32E006D9E21 /* Question.swift */,
 				3630F6792E3AA348006D9E21 /* AnswerResult.swift */,
 				365CA75D2E3C050A002F4F30 /* AnswerOption.swift */,
+				36EDB1252FADA65B00298AD9 /* TriviaResponse.swift */,
 			);
 			path = Models;
 			sourceTree = "<group>";
@@ -230,7 +233,7 @@
 			isa = PBXGroup;
 			children = (
 				3630F6822E3B34C7006D9E21 /* ThemeColors.swift */,
-				365CA75F2E3C809A002F4F30 /* UIImageView+Extension.swift */,
+				36EDB1292FADAAA700298AD9 /* String+HTMLDecoded.swift */,
 			);
 			path = Extensions;
 			sourceTree = "<group>";
@@ -258,9 +261,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		3630F6252E32ACC0006D9E21 /* DynamoxQuiz */ = {
+		3630F6252E32ACC0006D9E21 /* TriviaQuiz */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 3630F6502E32ACC4006D9E21 /* Build configuration list for PBXNativeTarget "DynamoxQuiz" */;
+			buildConfigurationList = 3630F6502E32ACC4006D9E21 /* Build configuration list for PBXNativeTarget "TriviaQuiz" */;
 			buildPhases = (
 				5FE89F5CCA1963262EA845DC /* [CP] Check Pods Manifest.lock */,
 				3630F6222E32ACC0006D9E21 /* Sources */,
@@ -272,14 +275,14 @@
 			);
 			dependencies = (
 			);
-			name = DynamoxQuiz;
+			name = TriviaQuiz;
 			productName = DynamoxQuiz;
-			productReference = 3630F6262E32ACC0006D9E21 /* DynamoxQuiz.app */;
+			productReference = 3630F6262E32ACC0006D9E21 /* TriviaQuiz.app */;
 			productType = "com.apple.product-type.application";
 		};
-		3630F63B2E32ACC3006D9E21 /* DynamoxQuizTests */ = {
+		3630F63B2E32ACC3006D9E21 /* TriviaQuizTests */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 3630F6532E32ACC4006D9E21 /* Build configuration list for PBXNativeTarget "DynamoxQuizTests" */;
+			buildConfigurationList = 3630F6532E32ACC4006D9E21 /* Build configuration list for PBXNativeTarget "TriviaQuizTests" */;
 			buildPhases = (
 				3630F6382E32ACC3006D9E21 /* Sources */,
 				3630F6392E32ACC3006D9E21 /* Frameworks */,
@@ -290,14 +293,14 @@
 			dependencies = (
 				3630F63E2E32ACC3006D9E21 /* PBXTargetDependency */,
 			);
-			name = DynamoxQuizTests;
+			name = TriviaQuizTests;
 			productName = DynamoxQuizTests;
-			productReference = 3630F63C2E32ACC3006D9E21 /* DynamoxQuizTests.xctest */;
+			productReference = 3630F63C2E32ACC3006D9E21 /* TriviaQuizTests.xctest */;
 			productType = "com.apple.product-type.bundle.unit-test";
 		};
-		3630F6452E32ACC4006D9E21 /* DynamoxQuizUITests */ = {
+		3630F6452E32ACC4006D9E21 /* TriviaQuizUITests */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 3630F6562E32ACC4006D9E21 /* Build configuration list for PBXNativeTarget "DynamoxQuizUITests" */;
+			buildConfigurationList = 3630F6562E32ACC4006D9E21 /* Build configuration list for PBXNativeTarget "TriviaQuizUITests" */;
 			buildPhases = (
 				3630F6422E32ACC4006D9E21 /* Sources */,
 				3630F6432E32ACC4006D9E21 /* Frameworks */,
@@ -308,9 +311,9 @@
 			dependencies = (
 				3630F6482E32ACC4006D9E21 /* PBXTargetDependency */,
 			);
-			name = DynamoxQuizUITests;
+			name = TriviaQuizUITests;
 			productName = DynamoxQuizUITests;
-			productReference = 3630F6462E32ACC4006D9E21 /* DynamoxQuizUITests.xctest */;
+			productReference = 3630F6462E32ACC4006D9E21 /* TriviaQuizUITests.xctest */;
 			productType = "com.apple.product-type.bundle.ui-testing";
 		};
 /* End PBXNativeTarget section */
@@ -349,9 +352,9 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				3630F6252E32ACC0006D9E21 /* DynamoxQuiz */,
-				3630F63B2E32ACC3006D9E21 /* DynamoxQuizTests */,
-				3630F6452E32ACC4006D9E21 /* DynamoxQuizUITests */,
+				3630F6252E32ACC0006D9E21 /* TriviaQuiz */,
+				3630F63B2E32ACC3006D9E21 /* TriviaQuizTests */,
+				3630F6452E32ACC4006D9E21 /* TriviaQuizUITests */,
 			);
 		};
 /* End PBXProject section */
@@ -438,15 +441,16 @@
 				3630F65A2E32AE4D006D9E21 /* HomeVC.swift in Sources */,
 				3630F6702E385444006D9E21 /* QuizVC.swift in Sources */,
 				365CA76A2E3D6723002F4F30 /* QuizViewModel.swift in Sources */,
-				365CA7602E3C809A002F4F30 /* UIImageView+Extension.swift in Sources */,
 				3630F67A2E3AA348006D9E21 /* AnswerResult.swift in Sources */,
 				3630F66B2E385405006D9E21 /* HomeScreen.swift in Sources */,
 				3630F6802E3AB01E006D9E21 /* APIService.swift in Sources */,
 				3630F6832E3B34C7006D9E21 /* ThemeColors.swift in Sources */,
 				3630F6782E3AA32E006D9E21 /* Question.swift in Sources */,
 				3630F66E2E385421006D9E21 /* QuizScreen.swift in Sources */,
+				36EDB1262FADA65B00298AD9 /* TriviaResponse.swift in Sources */,
 				3630F6732E3854E3006D9E21 /* ResultVC.swift in Sources */,
 				365CA75E2E3C050A002F4F30 /* AnswerOption.swift in Sources */,
+				36EDB12A2FADAAA700298AD9 /* String+HTMLDecoded.swift in Sources */,
 				3630F6752E3854F6006D9E21 /* ResultScreen.swift in Sources */,
 				3630F62A2E32ACC0006D9E21 /* AppDelegate.swift in Sources */,
 				3630F62C2E32ACC0006D9E21 /* SceneDelegate.swift in Sources */,
@@ -472,12 +476,12 @@
 /* Begin PBXTargetDependency section */
 		3630F63E2E32ACC3006D9E21 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			target = 3630F6252E32ACC0006D9E21 /* DynamoxQuiz */;
+			target = 3630F6252E32ACC0006D9E21 /* TriviaQuiz */;
 			targetProxy = 3630F63D2E32ACC3006D9E21 /* PBXContainerItemProxy */;
 		};
 		3630F6482E32ACC4006D9E21 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			target = 3630F6252E32ACC0006D9E21 /* DynamoxQuiz */;
+			target = 3630F6252E32ACC0006D9E21 /* TriviaQuiz */;
 			targetProxy = 3630F6472E32ACC4006D9E21 /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
@@ -633,7 +637,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = botega.pedro.DynamoxQuiz;
+				PRODUCT_BUNDLE_IDENTIFIER = botega.pedro.TriviaQuiz;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
@@ -661,7 +665,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = botega.pedro.DynamoxQuiz;
+				PRODUCT_BUNDLE_IDENTIFIER = botega.pedro.TriviaQuiz;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
@@ -757,7 +761,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		3630F6502E32ACC4006D9E21 /* Build configuration list for PBXNativeTarget "DynamoxQuiz" */ = {
+		3630F6502E32ACC4006D9E21 /* Build configuration list for PBXNativeTarget "TriviaQuiz" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				3630F6512E32ACC4006D9E21 /* Debug */,
@@ -766,7 +770,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		3630F6532E32ACC4006D9E21 /* Build configuration list for PBXNativeTarget "DynamoxQuizTests" */ = {
+		3630F6532E32ACC4006D9E21 /* Build configuration list for PBXNativeTarget "TriviaQuizTests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				3630F6542E32ACC4006D9E21 /* Debug */,
@@ -775,7 +779,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		3630F6562E32ACC4006D9E21 /* Build configuration list for PBXNativeTarget "DynamoxQuizUITests" */ = {
+		3630F6562E32ACC4006D9E21 /* Build configuration list for PBXNativeTarget "TriviaQuizUITests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				3630F6572E32ACC4006D9E21 /* Debug */,
